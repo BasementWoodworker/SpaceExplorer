@@ -180,8 +180,8 @@ Camera:
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60.000004
-  orthographic: 0
-  orthographic size: 5
+  orthographic: 1
+  orthographic size: 8
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -586,6 +586,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 6842447196336849418, guid: 6f04df9e0dea82e42984de888db3deea, type: 3}
+      propertyPath: projectilePrefab
+      value: 
+      objectReference: {fileID: 3972768331902972610, guid: 0a0c69f1f96fb3949aea08243c8891f6, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:

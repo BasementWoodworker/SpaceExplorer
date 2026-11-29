@@ -20,6 +20,7 @@ public class Ship : MonoBehaviour
     private float speedDecay = 5f;
     private float turnSpeed = 0.3f;
     private InputAction moveAction;
+    public Projectile projectilePrefab;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -63,5 +64,18 @@ public class Ship : MonoBehaviour
         {
             transform.Rotate(0, 0, -moveVal.x * turnSpeed);
         }
+    }
+
+    void OnAttack()
+    {
+        Projectile projectile = Instantiate<Projectile>(projectilePrefab, transform.position, transform.rotation);
+        projectile.Init(5, 20);
+    }
+
+    // Zoom in and out
+    void OnZoomInOut(InputValue value)
+    {
+        float zoomValue = value.Get<Vector2>().y;
+        Camera.main.orthographicSize -= zoomValue;
     }
 }
